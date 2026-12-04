@@ -34,10 +34,10 @@
 <p align="center">
   <a href="https://coding.ism.tw">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/report-dark-mobile-43e4ba264e6a.svg">
-    <source media="(max-width: 600px)" srcset="assets/report-light-mobile-4c14ada3f16a.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark-a98d6150b2cc.svg">
-    <img alt="Weekly report with daily coding time, language distribution, AI token usage, and compute estimates" src="assets/report-light-5e3135b327ba.svg" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/report-dark-mobile-1e99595c1957.svg">
+    <source media="(max-width: 600px)" srcset="assets/report-light-mobile-8b6f0b6bd7b9.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark-7a32b1e71340.svg">
+    <img alt="Weekly report with daily coding time, language distribution, AI token usage, and compute estimates" src="assets/report-light-801326d02efe.svg" width="100%">
   </picture>
   </a>
 </p>
@@ -46,7 +46,7 @@
 
 <p>
 <!-- ACTIVITY:START -->
-<sub>No public activity to display yet. This section will update automatically.</sub>
+<a href="https://github.com/LZSMIAO/rustdesk"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-696398b41e93.svg"><source media="(max-width: 600px)" srcset="assets/activity-a380ebad1267.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-d227d3110153.svg"><img src="assets/activity-6b3b9e66b449.svg" alt="Recent activity: LZSMIAO/rustdesk — 2026-12-03" width="100%"></picture></a>
 <!-- ACTIVITY:END -->
 </p>
 

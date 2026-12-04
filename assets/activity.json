@@ -1,3 +1,11 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "repo": "LZSMIAO/rustdesk",
+      "url": "https://github.com/LZSMIAO/rustdesk",
+      "verb": "Updated project",
+      "date": "2026-12-03",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to…"
+    }
+  ]
 }
