@@ -38,6 +38,17 @@
       "cover": "https://p1.music.126.net/VfVj2OEYiQGC7gLNBSRCHQ==/109951167812086198.jpg?param=160y160"
     },
     {
+      "id": "1468115086",
+      "name": "喜劇之王",
+      "artists": [
+        {
+          "id": "0",
+          "name": "李榮浩"
+        }
+      ],
+      "cover": "https://p1.music.126.net/o0VyGUABowZl5BGWf8nBYg==/109951172341406695.jpg?param=160y160"
+    },
+    {
       "id": "3326021479",
       "name": "姑射山",
       "artists": [
@@ -47,21 +58,6 @@
         }
       ],
       "cover": "https://p1.music.126.net/sIK8GfUvieD4wECRFEKxIw==/109951172189162519.jpg?param=160y160"
-    },
-    {
-      "id": "2685894081",
-      "name": "閉上眼老子就是贏家",
-      "artists": [
-        {
-          "id": "57379689",
-          "name": "蘇照欽"
-        },
-        {
-          "id": "35654284",
-          "name": "普信主義"
-        }
-      ],
-      "cover": "https://p1.music.126.net/dZQVJ9VAElHqIuan4giAmQ==/109951170624224261.jpg?param=160y160"
     }
   ]
 }
