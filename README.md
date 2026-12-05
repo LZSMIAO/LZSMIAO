@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-<a href="https://spotify.ism.tw" target="_blank" rel="noopener noreferrer"><img alt="Spotify now playing" src="https://spotify.ism.tw/card.svg" width="50%"></a><a href="https://gitmusicpage.ism.tw" target="_blank" rel="noopener noreferrer"><img src="assets/netease-596a6bf302b0.svg" alt="Recently played on NetEase Cloud Music" width="50%"></a>
+<a href="https://spotify.ism.tw" target="_blank" rel="noopener noreferrer"><img alt="Spotify now playing" src="https://spotify.ism.tw/card.svg" width="50%"></a><a href="https://gitmusicpage.ism.tw" target="_blank" rel="noopener noreferrer"><img src="assets/netease-640d2d186626.svg" alt="Recently played on NetEase Cloud Music" width="50%"></a>
 </p>
 
 <br>
