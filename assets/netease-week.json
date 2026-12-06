@@ -38,6 +38,17 @@
       "cover": "https://p1.music.126.net/VfVj2OEYiQGC7gLNBSRCHQ==/109951167812086198.jpg?param=160y160"
     },
     {
+      "id": "2726326257",
+      "name": "幽默感",
+      "artists": [
+        {
+          "id": "32913327",
+          "name": "某幻君"
+        }
+      ],
+      "cover": "https://p1.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
+    },
+    {
       "id": "1468115086",
       "name": "喜劇之王",
       "artists": [
@@ -47,17 +58,6 @@
         }
       ],
       "cover": "https://p1.music.126.net/o0VyGUABowZl5BGWf8nBYg==/109951172341406695.jpg?param=160y160"
-    },
-    {
-      "id": "3326021479",
-      "name": "姑射山",
-      "artists": [
-        {
-          "id": "35294138",
-          "name": "九重臨"
-        }
-      ],
-      "cover": "https://p1.music.126.net/sIK8GfUvieD4wECRFEKxIw==/109951172189162519.jpg?param=160y160"
     }
   ]
 }
