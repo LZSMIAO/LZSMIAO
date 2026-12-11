@@ -1,6 +1,17 @@
 {
   "tracks": [
     {
+      "id": "3470905764",
+      "name": "像你一樣",
+      "artists": [
+        {
+          "id": "30643660",
+          "name": "SwordsAndWalk"
+        }
+      ],
+      "cover": "https://p1.music.126.net/n7i09NObWs1NC8xI_WVOxg==/109951173054397003.jpg?param=160y160"
+    },
+    {
       "id": "3404878613",
       "name": "遠方見",
       "artists": [
@@ -13,7 +24,7 @@
           "name": "老番茄"
         }
       ],
-      "cover": "https://p2.music.126.net/O4HnWQ5l6iGPdLj1l6FGtw==/109951173537576625.jpg?param=160y160"
+      "cover": "https://p1.music.126.net/O4HnWQ5l6iGPdLj1l6FGtw==/109951173537576625.jpg?param=160y160"
     },
     {
       "id": "2726326257",
@@ -24,7 +35,7 @@
           "name": "某幻君"
         }
       ],
-      "cover": "https://p2.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
+      "cover": "https://p1.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
     },
     {
       "id": "2703941250",
@@ -39,7 +50,7 @@
           "name": "老番茄"
         }
       ],
-      "cover": "https://p2.music.126.net/UkvUL2iqqLGiQhGfBkcP7A==/109951170984903311.jpg?param=160y160"
+      "cover": "https://p1.music.126.net/UkvUL2iqqLGiQhGfBkcP7A==/109951170984903311.jpg?param=160y160"
     },
     {
       "id": "1986002384",
@@ -54,22 +65,7 @@
           "name": "老番茄"
         }
       ],
-      "cover": "https://p2.music.126.net/d47GgElJm6OuespPTY7Iew==/109951167924738637.jpg?param=160y160"
-    },
-    {
-      "id": "1883633155",
-      "name": "搖人",
-      "artists": [
-        {
-          "id": "32913327",
-          "name": "某幻君"
-        },
-        {
-          "id": "12623251",
-          "name": "老番茄"
-        }
-      ],
-      "cover": "https://p2.music.126.net/x24h8mWU1eV1l2cxAdb53A==/109951166481494589.jpg?param=160y160"
+      "cover": "https://p1.music.126.net/d47GgElJm6OuespPTY7Iew==/109951167924738637.jpg?param=160y160"
     }
   ]
 }
