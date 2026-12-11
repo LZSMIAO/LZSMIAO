@@ -9,22 +9,29 @@
           "name": "SwordsAndWalk"
         }
       ],
-      "cover": "https://p1.music.126.net/n7i09NObWs1NC8xI_WVOxg==/109951173054397003.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/n7i09NObWs1NC8xI_WVOxg==/109951173054397003.jpg?param=160y160"
     },
     {
-      "id": "3404878613",
-      "name": "遠方見",
+      "id": "3416118315",
+      "name": "深色",
       "artists": [
         {
-          "id": "32913327",
-          "name": "某幻君"
-        },
-        {
-          "id": "12623251",
-          "name": "老番茄"
+          "id": "35654284",
+          "name": "普信主義"
         }
       ],
-      "cover": "https://p1.music.126.net/O4HnWQ5l6iGPdLj1l6FGtw==/109951173537576625.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/wyuu1lxs7i6wcd1Wmuzncw==/109951174390578942.jpg?param=160y160"
+    },
+    {
+      "id": "1974976237",
+      "name": "愛人",
+      "artists": [
+        {
+          "id": "30444944",
+          "name": "莉莉周她說 Lily Chou-Chou Lied"
+        }
+      ],
+      "cover": "https://p2.music.126.net/VfVj2OEYiQGC7gLNBSRCHQ==/109951167812086198.jpg?param=160y160"
     },
     {
       "id": "2726326257",
@@ -35,37 +42,18 @@
           "name": "某幻君"
         }
       ],
-      "cover": "https://p1.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
     },
     {
-      "id": "2703941250",
-      "name": "沉溺",
+      "id": "1851497566",
+      "name": "八十八樓記事簿",
       "artists": [
         {
           "id": "32913327",
           "name": "某幻君"
-        },
-        {
-          "id": "12623251",
-          "name": "老番茄"
         }
       ],
-      "cover": "https://p1.music.126.net/UkvUL2iqqLGiQhGfBkcP7A==/109951170984903311.jpg?param=160y160"
-    },
-    {
-      "id": "1986002384",
-      "name": "老銀",
-      "artists": [
-        {
-          "id": "32913327",
-          "name": "某幻君"
-        },
-        {
-          "id": "12623251",
-          "name": "老番茄"
-        }
-      ],
-      "cover": "https://p1.music.126.net/d47GgElJm6OuespPTY7Iew==/109951167924738637.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/Fpkw_2z74WDQAAseAX_-CQ==/109951166069906797.jpg?param=160y160"
     }
   ]
 }
