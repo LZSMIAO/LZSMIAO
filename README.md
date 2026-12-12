@@ -34,10 +34,10 @@
 <p align="center">
   <a href="https://coding.ism.tw">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/report-dark-mobile-fd56026da138.svg">
-    <source media="(max-width: 600px)" srcset="assets/report-light-mobile-ec0790bd9a3d.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark-7ba5858c133b.svg">
-    <img alt="Weekly report with daily coding time, language distribution, AI token usage, and compute estimates" src="assets/report-light-49b4ae0fad21.svg" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/report-dark-mobile-37b60a2c4a3a.svg">
+    <source media="(max-width: 600px)" srcset="assets/report-light-mobile-d51c7cbedf7f.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark-68adc5e7d432.svg">
+    <img alt="Weekly report with daily coding time, language distribution, AI token usage, and compute estimates" src="assets/report-light-e1946d84c7fd.svg" width="100%">
   </picture>
   </a>
 </p>
