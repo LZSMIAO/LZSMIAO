@@ -1,6 +1,17 @@
 {
   "tracks": [
     {
+      "id": "2726326257",
+      "name": "幽默感",
+      "artists": [
+        {
+          "id": "32913327",
+          "name": "某幻君"
+        }
+      ],
+      "cover": "https://p2.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
+    },
+    {
       "id": "3470905764",
       "name": "像你一樣",
       "artists": [
@@ -32,17 +43,6 @@
         }
       ],
       "cover": "https://p2.music.126.net/VfVj2OEYiQGC7gLNBSRCHQ==/109951167812086198.jpg?param=160y160"
-    },
-    {
-      "id": "2726326257",
-      "name": "幽默感",
-      "artists": [
-        {
-          "id": "32913327",
-          "name": "某幻君"
-        }
-      ],
-      "cover": "https://p2.music.126.net/iEwHKY9T8FPHJiolX_s4rA==/109951171468293847.jpg?param=160y160"
     },
     {
       "id": "1851497566",
