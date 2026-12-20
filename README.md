@@ -1,9 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/art-dark-mobile-f6bd8f707934.svg">
-    <source media="(max-width: 600px)" srcset="assets/art-light-mobile-88bdd4557dcf.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/art-dark-e196e0e72ced.svg">
-    <img alt="Generated contour header, redrawn every day" src="assets/art-light-4d28dead6111.svg" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/art-dark-mobile-d4ef30d765d4.svg">
+    <source media="(max-width: 600px)" srcset="assets/art-light-mobile-c7704d4ec5c7.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/art-dark-7efa65ffccdb.svg">
+    <img alt="Generated contour header, redrawn every day" src="assets/art-light-0bfc4eb5b6ae.svg" width="100%">
   </picture>
 </p>
 
