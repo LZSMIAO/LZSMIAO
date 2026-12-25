@@ -9,7 +9,7 @@
           "name": "普信主義"
         }
       ],
-      "cover": "https://p1.music.126.net/wyuu1lxs7i6wcd1Wmuzncw==/109951174390578942.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/wyuu1lxs7i6wcd1Wmuzncw==/109951174390578942.jpg?param=160y160"
     },
     {
       "id": "3441101066",
@@ -20,7 +20,7 @@
           "name": "普信主義"
         }
       ],
-      "cover": "https://p1.music.126.net/wyuu1lxs7i6wcd1Wmuzncw==/109951174390578942.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/wyuu1lxs7i6wcd1Wmuzncw==/109951174390578942.jpg?param=160y160"
     },
     {
       "id": "2698341336",
@@ -31,18 +31,7 @@
           "name": "普信主義"
         }
       ],
-      "cover": "https://p1.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
-    },
-    {
-      "id": "2683804571",
-      "name": "萬眾魔星",
-      "artists": [
-        {
-          "id": "35654284",
-          "name": "普信主義"
-        }
-      ],
-      "cover": "https://p1.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
     },
     {
       "id": "2724564061",
@@ -53,7 +42,18 @@
           "name": "普信主義"
         }
       ],
-      "cover": "https://p1.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
+      "cover": "https://p2.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
+    },
+    {
+      "id": "2719381732",
+      "name": "畏懼",
+      "artists": [
+        {
+          "id": "35654284",
+          "name": "普信主義"
+        }
+      ],
+      "cover": "https://p2.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
     }
   ]
 }
