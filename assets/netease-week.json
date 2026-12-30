@@ -1,6 +1,17 @@
 {
   "tracks": [
     {
+      "id": "2724564061",
+      "name": "合上書本高考去",
+      "artists": [
+        {
+          "id": "35654284",
+          "name": "普信主義"
+        }
+      ],
+      "cover": "https://p2.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
+    },
+    {
       "id": "2719381732",
       "name": "畏懼",
       "artists": [
@@ -14,17 +25,6 @@
     {
       "id": "2698341336",
       "name": "腦漿天氣預報",
-      "artists": [
-        {
-          "id": "35654284",
-          "name": "普信主義"
-        }
-      ],
-      "cover": "https://p2.music.126.net/hB5sEmB4-RkkZmdBs5Cw_Q==/109951173581290820.jpg?param=160y160"
-    },
-    {
-      "id": "2724564061",
-      "name": "合上書本高考去",
       "artists": [
         {
           "id": "35654284",
